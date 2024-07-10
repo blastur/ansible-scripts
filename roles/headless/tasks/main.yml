@@ -4,3 +4,9 @@
     file: arch.yml
   when:
     - ansible_facts['distribution'] == "Archlinux"
+
+- name: Debian headless packages
+  ansible.builtin.include_tasks:
+    file: debian.yml
+  when:
+    - ansible_facts['distribution'] == "Debian"

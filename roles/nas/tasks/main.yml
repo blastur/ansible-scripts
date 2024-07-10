@@ -1,0 +1,6 @@
+---
+- name: Debian nas packages
+  ansible.builtin.include_tasks:
+    file: debian.yml
+  when:
+    - ansible_facts['distribution'] == "Debian"

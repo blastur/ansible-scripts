@@ -1,0 +1,22 @@
+- name: Update package cache
+  apt:
+    update_cache: yes
+
+- name: Install Debian base packages
+  package:
+    name: "{{ item }}"
+    state: latest
+  loop:
+    - smartmontools
+    - zfs-zed
+  become: yes
+
+- name: upload smartd config
+  copy:
+    src: smartd.conf
+    dest: /etc/smartd.conf
+    owner: root
+    group: root
+    mode: 0644
+  notify:
+  - restart smartd

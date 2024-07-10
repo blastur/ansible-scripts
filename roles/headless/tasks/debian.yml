@@ -1,0 +1,23 @@
+- name: Update package cache
+  ansible.builtin.apt:
+    update_cache: yes
+
+- name: Install Debian base packages
+  ansible.builtin.package:
+    name: "{{ item }}"
+    state: latest
+  loop:
+    - htop
+    - unzip
+    - man-db
+    - bash
+    - ssh
+    - git
+    - udisks2
+    - encfs
+    - python3
+    - nano
+    - sshfs
+    - yadm
+    - wireguard-tools
+  become: yes

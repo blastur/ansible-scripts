@@ -1,0 +1,4 @@
+[servers]
+cartego ansible_user=root
+athos ansible_user=root
+
