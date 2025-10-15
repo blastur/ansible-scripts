@@ -17,6 +17,7 @@
     - which
     - yadm
     - wireguard-tools
+    - rclone
   become: yes
 
 - name: Install Archlinux audio packages
