@@ -2,5 +2,5 @@
 - hosts: localhost
   roles:
     - headless
-    - i3-desktop
+    - sway-desktop
     - desktop-apps
