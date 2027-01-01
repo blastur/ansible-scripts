@@ -13,4 +13,5 @@
     - wl-clipboard
     - polkit    
     - grim
+    - pulsemixer
   become: yes
