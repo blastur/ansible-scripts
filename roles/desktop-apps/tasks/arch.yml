@@ -7,7 +7,7 @@
     - syncthing
     - keepassxc
     - firefox
-    - network-manager-applet
+    - networkmanager
   become: yes
 
 - name: Install blueman
